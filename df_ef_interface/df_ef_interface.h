@@ -33,7 +33,7 @@ class EventHandler;
  *  \param[in] configuration Configuration tree for the EventHandler. The content of the tree
  *			is specific to the df_ef_interface implementation used.
  */
-extern "C" std::unique_ptr<EventHandler> createEventHandler(const boost::property_tree::ptree& configuration);
+std::unique_ptr<EventHandler> createEventHandler(const boost::property_tree::ptree& configuration);
 
 /*! \brief Represents a df_ef_interface EventHandler.
  *
