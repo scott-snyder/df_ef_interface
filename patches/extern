@@ -1,0 +1,6 @@
+Bottom: 03eb79c163a35e2a900b3da2b8f0e4103f2e7a90
+Top:    03eb79c163a35e2a900b3da2b8f0e4103f2e7a90
+Author: sss <sss@karma>
+Date:   2026-02-21 22:19:45 -0500
+
+Don't use extern "C" for something returning a unique_ptr...
