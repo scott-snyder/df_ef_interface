@@ -1,11 +1,10 @@
 {
   "version": 5,
-  "prev": "539f15d6fa39635f835f9f89acfc26e5ee6ba346",
-  "head": "a435cda961efaa4fa70bc78a3f14b205bd34e752",
+  "prev": "15c85d75222e1ce2aa1a9007a2760d61cc73275b",
+  "head": "687bfb89397a04ccd9602f69c90286b5257f1e45",
   "applied": [
     "extern",
-    "gitignore",
-    "refresh-temp"
+    "gitignore"
   ],
   "unapplied": [],
   "hidden": [],
@@ -14,10 +13,7 @@
       "oid": "1e78477ab7ed1d885ec26009a68a97f430100118"
     },
     "gitignore": {
-      "oid": "c0cc7e8c79ace3aaf8c0e38b7bff995276827780"
-    },
-    "refresh-temp": {
-      "oid": "a435cda961efaa4fa70bc78a3f14b205bd34e752"
+      "oid": "687bfb89397a04ccd9602f69c90286b5257f1e45"
     }
   }
 }
